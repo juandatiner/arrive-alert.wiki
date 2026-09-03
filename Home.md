@@ -11,6 +11,9 @@ el README del repo tiene el resumen rapido y como correr el proyecto.
 
 - **[Arquitectura](Arquitectura)** — como estan organizadas pantallas,
   servicios y modelos, y el flujo de un viaje de principio a fin.
+- **[Rutas TransMilenio y SITP](Rutas-TransMilenio-y-SITP)** — como se
+  metieron 620MB de GTFS oficial en 8.7MB de assets, y como funciona
+  elegir ruta y paraderos en vez de una direccion.
 - **[Ciclo de Permisos](Ciclo-de-Permisos)** — por que la app nunca queda
   atascada sin salida cuando el usuario niega ubicacion o notificaciones.
 - **[Mapa, Geocodificacion y Rutas](Mapa-Geocodificacion-y-Rutas)** —
